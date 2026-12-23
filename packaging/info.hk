@@ -1,1 +1,18 @@
+[metadata]
+-> name    => hexai
+-> version => 1.0.0
+-> authors => HackerOS Team
+-> license => see upstream
+-> tags    => "hackeros"
 
+[description]
+-> summary => HexAi
+
+[specs]
+-> arch => any
+
+[sandbox]
+-> disabled => true
+
+[recipe]
+-> unavailable => ""
