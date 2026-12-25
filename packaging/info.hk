@@ -2,11 +2,12 @@
 -> name    => hexai
 -> version => 1.0.0
 -> authors => HackerOS Team
--> license => see upstream
--> tags    => "hackeros"
+-> license => GPL-3.0
+-> tags    => "ai, assistant, hackeros"
 
 [description]
--> summary => HexAi
+-> summary => HexAi — lokalny asystent AI
+-> long    => Lokalny asystent AI z interfejsem desktopowym, terminalowym i REST API.
 
 [specs]
 -> arch => any
@@ -15,4 +16,4 @@
 -> disabled => true
 
 [recipe]
--> unavailable => ""
+-> unavailable => "projekt HexAi nie ma jeszcze żadnego wydania z gotowymi plikami"
